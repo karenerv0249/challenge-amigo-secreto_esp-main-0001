@@ -6,7 +6,7 @@ Una aplicación web simple que permite a los usuarios ingresar nombres de amigos
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades Principales
 
 - ✅ Agregar nombres a la lista
 - ✅ Validar campos vacíos
@@ -17,13 +17,11 @@ Una aplicación web simple que permite a los usuarios ingresar nombres de amigos
 
 ---
 
-## 📸 Vista previa
+## Vista previa
 
-> *(Incluye una captura si gustas, o elimina esta sección si no la tienes por ahora)*
+<img width="1336" height="938" alt="Captura de pantalla 2025-08-06 002047" src="https://github.com/user-attachments/assets/c0ece642-aed1-4d38-bb12-375d607fb65f" />
 
----
-
-## 🚀 ¿Cómo usar el proyecto?
+## ¿Cómo usar el proyecto?
 
 ### 1. Clona el repositorio
 
